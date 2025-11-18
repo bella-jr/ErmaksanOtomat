@@ -1,0 +1,308 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="ErmaksanOtomat.Main" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>ErmaksanOtomat - CNC</title>
+    <meta name="author" content="ErmaksanOtomat">
+    <meta name="description"
+        content="ErmaksanOtomat - Cnc Torna ve Otomat Hizmetleri, Prototip ve Seri Üretim Çözümleri">
+    <meta name="keywords"
+        content="ErmaksanOtomat, CNC, Otomat, Cnc Otomat, Cnc Torna, Prototip Üretim, Seri Üretim, Özel Parça İmalatı">
+
+    <meta name="robots" content="INDEX,FOLLOW">
+    <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+    <link rel="apple-touch-icon" sizes="57x57" href="assets/img/tum-resimler/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="assets/img/tum-resimler/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="assets/img/tum-resimler/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="assets/img/tum-resimler/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="assets/img/tum-resimler/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="assets/img/tum-resimler/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/tum-resimler/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="assets/img/tum-resimler/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/tum-resimler/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/tum-resimler/LogoErmaksan-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/tum-resimler/LogoErmaksan-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/tum-resimler/LogoErmaksan-96x96 .png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/tum-resimler/LogoErmaksan-16x16.png">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/img/tum-resimler/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="../../../css2?family=Red+Hat+Display:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/app.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <div class="th-menu-wrapper">
+        <div class="th-menu-area text-center"><button class="th-menu-toggle"><i class="fal fa-times"></i></button>
+            <div class="mobile-logo"><a href="index.html">
+                    <img src="assets/img/tum-resimler/logo.png" alt="ErmaksanOtomat | Cnc | Alüminyum | Torna ">
+
+                </a></div>
+            <div class="th-mobile-menu">
+                <ul>
+                    <li class="menu-item-has-children"><a href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li class="menu-item-has-children"><a href="hakkimizda.aspx">Hakkımızda</a>
+                    </li>
+                    <li class="menu-item-has-children"><a href="hizmetlerimiz.html">Hizmetlerimiz</a>
+                        <ul class="sub-menu">
+                            <li><a href="cnc-torna.html">Cnc Torna</a></li>
+                            <li><a href="cnc-otomat.html">Cnc Otomat </a></li>
+                            <li><a href="prototip-uretim.html">Prototip Üretim </a></li>
+                            <li><a href="seri-uretim.html">Seri Üretim</a></li>
+                            <li><a href="ozel-parca-imalati.html">Özel Parça İmalatı</a></li>
+                            <li><a href="kalite-kontrol&test.html">Kalite Kontrol & Test</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item"><a href="galeri.html">Galeri</a>
+
+                    </li>
+                    <li class="menu-item"><a href="iletisim.html">İletişim</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="sidemenu-wrapper d-none d-lg-block">
+        <div class="sidemenu-content"><button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
+            <div class="widget">
+                <div class="th-widget-about">
+                    <div class="about-logo"><a href="index.html">
+                            <h4 class="text-white">ErmaksanOtomat</h4>
+                        </a></div>
+                    <p class="about-text">Ermaksan Otomat, modern Cnc teknolojisi ve deneyimli ekibiyle her projeye özel
+                        çözümler sunar. Yüksek hassasiyetle işlenen parçalar, kaliteli üretim standartları ve zamanında
+                        teslimat ile müşterilerimize güvenilir ve sürdürülebilir hizmet sağlıyoruz.</p>
+                    <div class="th-social"><a target="_blank" href="https://www.instagram.com/ermaksan.otomat/"><i
+                                class="fab fa-instagram"></i></a></div>
+                </div>
+            </div>
+            <div class="widget">
+                <h3 class="widget_title">Bilgilendirme</h3>
+                <div class="th-widget-contact">
+                    <div class="info-wrap">
+                        <p class="info-wrap_text">Maltepe Mah. Çifte Havuzlar Cad. Prestij İş Mrk. No:27/316
+                            Zeytinburnu, İstanbul</p>
+                    </div>
+                    <div class="info-wrap">
+                        <p class="info-wrap_text">Pzt-Cum : 08.30-19.00</p>
+                    </div>
+                    <div class="info-wrap"><a href="tel:+905336692446" class="info-wrap_link">+90 (533) 669 24 46 </a><a
+                            href="mailto:ermaksan34@hotmail.com" class="info-wrap_link">ermaksan34@hotmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="widget widget_nav_menu">
+                <h3 class="widget_title">Keşfedin</h3>
+                <div class="menu-all-pages-container">
+                    <ul class="menu">
+                        <li><a href="hakkimizda.aspx">Hakkımızda</a></li>
+                        <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                        <li><a href="galeri.html">Fotoğraf Galerisi</a></li>
+                        <li><a href="iletisim.html">Bize Ulaşın</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="th-header header-layout7">
+        <div class="top-area" data-bg-src="assets/img/tum-resimler/bg/header_bg_1.png">
+
+            <div class="menu-top">
+                <div class="container">
+                    <div class="row align-items-center justify-content-center justify-content-sm-between">
+                        <div class="col-auto d-none d-sm-block"><a class="header-link" href="tel:+905336692446"><i
+                                    class="icon-btn fas fa-phone"></i>0533 669 24 46</a> <a
+                                class="header-link d-none d-lg-inline-block" href="mailto:ermaksan34@hotmail.com"><i
+                                    class="icon-btn fas fa-envelope"></i>ermaksan34@hotmail.com</a></div>
+                        <div class="col-auto">
+                            <div class="th-social"><a target="_blank"
+                                    href="https://www.instagram.com/ermaksan.otomat/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="/iletisim.html" class="d-lg-none"><i
+                                        class="fa-solid fa-phone"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sticky-wrapper">
+            <div class="sticky-active">
+                <div class="menu-area">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-between">
+                            <div class="col-auto">
+                                <div class="header-logo">
+                                    <a href="index.html" class=""><img src="assets/img/tum-resimler/logo.png"
+                                            alt="ErmaksanOtomat | Cnc | Alüminyum | Torna ">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-auto">
+                                <div class="row align-items-center justify-content-between">
+                                    <div class="col-auto">
+                                        <nav class="main-menu d-none d-lg-inline-block">
+                                            <ul>
+                                                <li class="menu-item"><a href="index.html">Ana Sayfa</a></li>
+                                                <li class="menu-item"><a href="hakkimizda.aspx">Hakkımızda</a>
+                                                </li>
+                                                <li class="menu-item"><a href="hizmetlerimiz.html">Hizmetlerimiz</a>
+                                                    <ul class="sub-menu">
+                                                        <li><a href="cnc-torna.html">Cnc Torna</a></li>
+                                                        <li><a href="cnc-otomat.html">Cnc Otomat </a></li>
+                                                        <li><a href="prototip-uretim.html">Prototip Üretim </a></li>
+                                                        <li><a href="seri-uretim.html">Seri Üretim</a></li>
+                                                        <li><a href="ozel-parca-imalati.html">Özel Parça İmalatı</a>
+                                                        </li>
+                                                        <li><a href="kalite-kontrol&test.html">Kalite Kontrol & Test</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="menu-item"><a href="galeri.html">Galeri</a>
+
+                                                </li>
+                                                <li class="menu-item"><a href="iletisim.html">İletişim</a>
+                                                </li>
+                                            </ul>
+                                        </nav><button type="button" class="th-menu-toggle d-inline-block d-lg-none"><i
+                                                class="far fa-bars"></i></button>
+                                    </div>
+                                    <div class="col-auto d-none d-xl-block">
+                                        <div class="header-button"> <a href="#"
+                                                class="icon-btn style2 sideMenuToggler"><i class="far fa-bars"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="logo-shape" data-bg-src="assets/img/tum-resimler/bg/pattern_bg_1.png"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <footer class="footer-wrapper footer-layout1" data-bg-src="assets/img/tum-resimler/footer_bg_1.png">
+        <div class="widget-area">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-md-6 col-xxl-3 col-xl-3">
+                        <div class="widget footer-widget">
+                            <div class="th-widget-about">
+                                <div class="about-logo"><a href="index.html"><img src="assets/img/tum-resimler/logo.png"
+                                            alt="ErmaksanOtomat | Cnc | Alüminyum | Torna "></a></div>
+                                <p class="about-text">Ermaksan Otomat, modern Cnc teknolojisi ve deneyimli ekibiyle her
+                                    projeye özel çözümler sunar.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-auto">
+                        <div class="widget widget_nav_menu footer-widget">
+                            <h3 class="widget_title">Keşfedin</h3>
+                            <div class="menu-all-pages-container">
+                                <ul class="menu">
+                                    <li><a href="hakkimizda.aspx">Hakkımızda</a></li>
+                                    <li><a href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                                    <li><a href="galeri.html">Fotoğraf Galerisi</a></li>
+                                    <li><a href="iletisim.html">Bize Ulaşın</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-auto">
+                        <div class="widget footer-widget">
+                            <h3 class="widget_title">Bilgilendirme</h3>
+                            <div class="th-widget-contact">
+                                <div class="info-wrap">
+                                    <p class="info-wrap_text">Maltepe Mah. Çifte Havuzlar Cad. Prestij İş Mrk. No:27/316
+                                        Zeytinburnu, İstanbul
+                                    </p>
+                                </div>
+                                <div class="info-wrap">
+                                    <p class="info-wrap_text">Pzt-Cum : 08.30-19.00 </p>
+                                </div>
+                                <div class="info-wrap"><a href="tel:+905336692446" class="info-wrap_link">+90 (533) 669
+                                        24 46
+                                    </a><a href="mailto:ermaksan34@hotmail.com"
+                                        class="info-wrap_link">ermaksan34@hotmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <div class="widget footer-widget">
+                            <h3 class="widget_title">Konumumuz</h3>
+                            <div class="recent-post-wrap">
+                                <!-- Google Maps -->
+                                <div class="pbmit-contact-widget-map" style="margin-top: 15px;">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.1506088162146!2d28.89919897959191!3d41.02865623743059!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cabaf69759b6db%3A0x12bd24169e97ae2c!2zUHJlc3RpZ2UgxLDFnyBNZXJrZXpp!5e0!3m2!1str!2str!4v1760222826266!5m2!1str!2str"
+                                        width="100%" height="200" style="border:0; border-radius:10px;"
+                                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                    </iframe>
+                                </div>
+                                <!-- /Google Maps -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-wrap">
+            <div class="container">
+                <p class="copyright-text text-center">&copy; <span id="current-year"> 2025</span><a
+                        href="https://bellayazilim.com" target="_blank" rel="dofollow"
+                        title="Bella Yazılım - Profesyonel Web Yazılım ve SEO Ajansı"> Bella Yazılım</a> Tüm Hakları
+                    Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="scroll-top"><svg class="progress-circle svg-content" width="100%" height="100%" viewbox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg></div>
+        </div>
+        
+    </form>
+        <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+
+    <script src="assets/js/app.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        /* Sağ tık (context menu) engelleyicisini devre dışı bırak */
+        document.addEventListener('contextmenu', function (e) {
+            // capture fazında geliyoruz: diğer handler'ların çalışmasını engelle
+            e.stopImmediatePropagation();
+            // hiçbir preventDefault çağırmayarak tarayıcı menüsünün açılmasına izin veriyoruz
+        }, true);
+
+        /* Klavye (devtools) engelleyicisini devre dışı bırak */
+        document.addEventListener('keydown', function (e) {
+            // capture fazında tüm keydown handler'larını engelle
+            e.stopImmediatePropagation();
+            // (default davranışa dokunmuyoruz => F12, Ctrl+Shift+I, Ctrl+U vb. çalışır)
+        }, true);
+
+        /* Eğer dosyada document.onkeydown = ... gibi atama varsa onu da kaldır */
+        try { document.onkeydown = null; } catch (err) { /* ignore */ }
+    </script>
+</body>
+</html>
